@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Gallery - Maitree Pediatric Surgical Hospital</title>
+  <meta name="description" content="Photo gallery of Maitree Pediatric Surgical Hospital Rajkot">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <div class="container">
+    <div class="top-bar-left">
+      <a href="mailto:maitreepedsurgicalhospital@gmail.com"><i class="fa-regular fa-envelope"></i> maitreepedsurgicalhospital@gmail.com</a>
+    </div>
+    <div class="top-bar-right">
+      <div class="social-links">
+        <a href="https://www.facebook.com/profile.php?id=100080026970207" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/maitree_hospital" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <img src="images/logo.png" alt="Maitree Hospital Logo" width="309" height="88">
+    </a>
+    <div class="header-info">
+      <div class="header-item">
+        <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+        <div class="text">
+          <small>6th Floor, RK Prime Plus,<br>Nr. HDFC Bank, Balaji Hall Chowk,<br>150 Ft. Ring Road, Rajkot - 360004</small>
+        </div>
+      </div>
+      <div class="header-item">
+        <div class="icon"><i class="fa-solid fa-mobile-screen"></i></div>
+        <div class="text">
+          <strong>+91 8980 955 557</strong>
+          <small><a href="contact.html" style="color:#afafaf;">Request an appointment <i class="fa-solid fa-angle-right"></i></a></small>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="navbar">
+  <div class="container">
+    <div class="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About Us</a>
+      <a href="gallery.html" class="active">Photo Gallery</a>
+      <a href="diseases.html">Diseases</a>
+      <a href="facilities.html">Facilities</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<section class="section section-gallery">
+  <div class="container">
+    <div class="gallery-filters">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="doctor">Doctor</button>
+      <button data-filter="ot">Operation Theatre</button>
+      <button data-filter="rooms">Rooms</button>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" data-category="rooms">
+        <div class="gallery-item-inner">
+          <img src="images/gallery/doctor-1.jpg" alt="Rooms">
+          <div class="gallery-overlay"><span class="gallery-view-btn">View</span></div>
+        </div>
+        <div class="gallery-label">Rooms</div>
+      </div>
+      <div class="gallery-item" data-category="rooms">
+        <div class="gallery-item-inner">
+          <img src="images/gallery/doctor-2.jpg" alt="Rooms">
+          <div class="gallery-overlay"><span class="gallery-view-btn">View</span></div>
+        </div>
+        <div class="gallery-label">Rooms</div>
+      </div>
+      <div class="gallery-item" data-category="rooms">
+        <div class="gallery-item-inner">
+          <img src="images/gallery/doctor-3.jpg" alt="Rooms">
+          <div class="gallery-overlay"><span class="gallery-view-btn">View</span></div>
+        </div>
+        <div class="gallery-label">Rooms</div>
+      </div>
+      <div class="gallery-item" data-category="ot">
+        <div class="gallery-item-inner">
+          <img src="images/gallery/ot-1.jpg" alt="Operation Theatre">
+          <div class="gallery-overlay"><span class="gallery-view-btn">View</span></div>
+        </div>
+        <div class="gallery-label">Operation Theatre</div>
+      </div>
+      <div class="gallery-item" data-category="ot">
+        <div class="gallery-item-inner">
+          <img src="images/gallery/ot-2.jpg" alt="Operation Theatre">
+          <div class="gallery-overlay"><span class="gallery-view-btn">View</span></div>
+        </div>
+        <div class="gallery-label">Operation Theatre</div>
+      </div>
+      <div class="gallery-item" data-category="ot">
+        <div class="gallery-item-inner">
+          <img src="images/gallery/ot-3.jpg" alt="Operation Theatre">
+          <div class="gallery-overlay"><span class="gallery-view-btn">View</span></div>
+        </div>
+        <div class="gallery-label">Operation Theatre</div>
+      </div>
+      <div class="gallery-item" data-category="doctor">
+        <div class="gallery-item-inner">
+          <img src="images/gallery/rooms-1.jpg" alt="Doctor">
+          <div class="gallery-overlay"><span class="gallery-view-btn">View</span></div>
+        </div>
+        <div class="gallery-label">Doctor</div>
+      </div>
+      <div class="gallery-item" data-category="doctor">
+        <div class="gallery-item-inner">
+          <img src="images/gallery/rooms-2.jpg" alt="Doctor">
+          <div class="gallery-overlay"><span class="gallery-view-btn">View</span></div>
+        </div>
+        <div class="gallery-label">Doctor</div>
+      </div>
+      <div class="gallery-item" data-category="doctor">
+        <div class="gallery-item-inner">
+          <img src="images/gallery/rooms-3.jpg" alt="Doctor">
+          <div class="gallery-overlay"><span class="gallery-view-btn">View</span></div>
+        </div>
+        <div class="gallery-label">Doctor</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h3>Information</h3>
+        <p><a href="index.html">Home</a></p>
+        <p><a href="about.html">About Us</a></p>
+        <p><a href="gallery.html">Photo Gallery</a></p>
+        <p><a href="diseases.html">Diseases</a></p>
+        <p><a href="facilities.html">Facilities</a></p>
+        <p><a href="contact.html">Contact</a></p>
+      </div>
+      <div class="footer-col">
+        <h3>Contact Us</h3>
+        <ul class="footer-contact">
+          <li><span class="fc-icon"><i class="fa-solid fa-location-dot"></i></span><span>6th Floor, RK Prime Plus, Near HDFC Bank, Balaji Hall Chowk, 150 Ft Ring Road, Rajkot - 360004</span></li>
+          <li><span class="fc-icon"><i class="fa-solid fa-phone"></i></span><span><a href="tel:+918980955557">+91 8980 955 557</a><br><a href="tel:+918160788871">+91 8160 788 871</a></span></li>
+          <li><span class="fc-icon"><i class="fa-solid fa-envelope"></i></span><span><a href="mailto:maitreepedsurgicalhospital@gmail.com">maitreepedsurgicalhospital@gmail.com</a></span></li>
+          <li><span class="fc-icon"><i class="fa-solid fa-clock"></i></span><span>Mon - Sat: 10:00 am - 7:30 pm<br>Sun: Closed</span></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Location</h3>
+        <p>6th Floor, RK Prime Plus, Near HDFC Bank, Balaji Hall Chowk, 150 Ft Ring Road, Rajkot - 360004</p>
+        <div style="margin-top:15px;border-radius:6px;overflow:hidden;">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3691.5!2d70.8!3d22.3!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjLCsDE4JzAwLjAiTiA3MMKwNDgnMDAuMCJF!5e0!3m2!1sen!2sin!4v1" width="100%" height="180" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="container">
+      <p>&copy; 2026 Maitree Pediatric Surgical Hospital, Rajkot. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+
